@@ -49,7 +49,7 @@
     var fills = ['#1D1D1F', '#AE644A', '#1F2B45', '#8BCFC2', '#22509E', '#97A285'];
     word.innerHTML = letters.map(function (l, i) {
       var c = fills[i];
-      var b = 'linear-gradient(115deg,' + c + ' 0%,' + c + ' 46%,rgba(255,255,255,.18) 50%,' + c + ' 56%,' + c + ' 100%),' + c;
+      var b = c;
       return '<span aria-hidden="true" style="--b:' + b + '">' + l + '</span>';
     }).join('');
   }
