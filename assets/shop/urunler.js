@@ -50,6 +50,11 @@ const DIKIS = {
   relax: 'M8 158 L64 179 M392 158 L336 179 M78 410 C140 418 260 418 322 410',
   oversize: 'M4 195 L52 209 M396 195 L348 209 M60 414 C132 422 268 422 340 414',
 };
+const KOL = {
+  regular: 'M88 49 C80 80 84 118 96 148 M312 49 C320 80 316 118 304 148',
+  relax: 'M70 52 C62 88 67 122 80 150 M330 52 C338 88 333 122 320 150',
+  oversize: 'M54 59 C44 100 50 140 64 168 M346 59 C356 100 350 140 336 168',
+};
 let sayac = 0;
 export function tisort(u, kalip = 'relax') {
   const n = `t${++sayac}`;
@@ -57,8 +62,10 @@ export function tisort(u, kalip = 'relax') {
   const koyu = ['komur', 'kahve', 'gece-mavisi'].includes(c.id);
   const on = GOVDE[kalip](52);
   const arka = GOVDE[kalip](44);
-  const golge = `<linearGradient id="${n}g"><stop offset=".08" stop-color="#000" stop-opacity=".16"/><stop offset=".28" stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset=".72" stop-color="#000" stop-opacity="0"/><stop offset=".92" stop-color="#000" stop-opacity=".18"/></linearGradient>`;
-  const kat = `<path d="${on}" fill="url(#${n}g)"/><path d="${DIKIS[kalip]}" fill="none" stroke="${koyu ? '#fff' : '#000'}" stroke-opacity=".16" stroke-width="1.6"/><path d="${on}" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="1.2"/>`;
+  // Kumaş görünümü: yanlarda hafif gölge ve dikişler
+  const golge = `<linearGradient id="${n}g"><stop offset=".06" stop-color="#000" stop-opacity=".13"/><stop offset=".24" stop-color="#000" stop-opacity=".02"/><stop offset=".5" stop-color="#fff" stop-opacity=".04"/><stop offset=".76" stop-color="#000" stop-opacity=".02"/><stop offset=".94" stop-color="#000" stop-opacity=".15"/></linearGradient>`;
+  const cizgi = koyu ? '#fff' : '#000';
+  const kat = `<path d="${on}" fill="url(#${n}g)"/><path d="${DIKIS[kalip]}" fill="none" stroke="${cizgi}" stroke-opacity=".16" stroke-width="1.4"/><path d="${KOL[kalip]}" fill="none" stroke="${cizgi}" stroke-opacity=".2" stroke-width="1.4"/><path d="${on}" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="1"/>`;
   let ic;
   if (u.cizim) {
     ic = cizimler[u.cizim]

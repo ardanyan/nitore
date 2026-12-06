@@ -25,8 +25,9 @@ function ciz() {
   const sepet = sepetOku();
   const favori = favoriOku();
   const adet = sepet.reduce((t, s) => t + s.adet, 0);
-  $$('[data-adet="sepet"]').forEach((e) => { e.textContent = ` (${adet})`; });
-  $$('[data-adet="favori"]').forEach((e) => { e.textContent = favori.length ? ` (${favori.length})` : ''; });
+  const sayac = (ad, n) => $$(`[data-adet="${ad}"]`).forEach((e) => { e.textContent = n; e.hidden = !n; });
+  sayac('sepet', adet);
+  sayac('favori', favori.length);
   $$('[data-favori]').forEach((b) => b.setAttribute('aria-pressed', favori.includes(b.dataset.favori)));
   const fl = $('[data-favoriler]');
   if (fl) {
@@ -46,7 +47,7 @@ function ciz() {
 
 function sepetCiz(kok, sepet, adet) {
   if (!sepet.length) {
-    kok.innerHTML = '<div class="bos"><p>Sepetiniz boş.</p><a class="btn btn--primary" href="tisortler.html">Tişörtleri gör</a></div>';
+    kok.innerHTML = '<div class="bos"><p>Sepetiniz boş.</p><a class="btn btn--ana" href="tisortler.html">Tişörtleri gör</a></div>';
     return;
   }
   const satir = (s, i) => {
@@ -58,7 +59,7 @@ function sepetCiz(kok, sepet, adet) {
       <button class="sil" type="button" data-islem="sil" data-i="${i}" aria-label="Çıkar: ${u.ad}">Çıkar</button></li>`;
   };
   kok.innerHTML = `<div class="iki"><ul class="satirlar">${sepet.map(satir).join('')}</ul>
-    <aside class="ozet" aria-labelledby="ozet-h"><h2 id="ozet-h">Özet</h2><ul class="rows"><li><span class="rows__name">Ürün</span><span class="rows__value">${adet} adet</span></li><li><span class="rows__name">Toplam</span><span class="rows__value">${toplam(sepet)}</span></li></ul><a class="btn btn--primary" href="odeme.html">Ödemeye geç</a><p>Satış 2027 yazında başlıyor. Ödeme adımı şimdilik demo.</p></aside></div>`;
+    <aside class="ozet" aria-labelledby="ozet-h"><h2 id="ozet-h">Özet</h2><ul class="rows"><li><span class="rows__name">Ürün</span><span class="rows__value">${adet} adet</span></li><li><span class="rows__name">Toplam</span><span class="rows__value">${toplam(sepet)}</span></li></ul><a class="btn btn--ana" href="odeme.html">Ödemeye geç</a><p>Satış 2027 yazında başlıyor. Ödeme adımı şimdilik demo.</p></aside></div>`;
 }
 
 document.addEventListener('click', (e) => {
@@ -155,6 +156,12 @@ if (form) {
     d.textContent = sepetOku().length ? 'Form çalışıyor. Bu bir demo olduğu için sipariş oluşmadı ve bilgileriniz gönderilmedi.' : 'Sepetiniz boş. Önce bir tişört ekleyin.';
   });
 }
+const menuDugme = $('.menu-ac');
+const menuAc = (ac) => { $('#menu').classList.toggle('acik', ac); menuDugme.setAttribute('aria-expanded', ac); };
+menuDugme.addEventListener('click', () => menuAc(menuDugme.getAttribute('aria-expanded') !== 'true'));
+$('#menu').addEventListener('click', (e) => { if (e.target.closest('a')) menuAc(false); });
+addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('#menu.acik')) { menuAc(false); menuDugme.focus(); } });
+matchMedia('(min-width: 768px)').addEventListener('change', () => menuAc(false));
 addEventListener('storage', ciz);
 addEventListener('pageshow', (e) => { if (e.persisted) ciz(); });
 ciz();
