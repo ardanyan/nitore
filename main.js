@@ -2,15 +2,15 @@
   'use strict';
 
   var COLORS = [
-    { name: 'Tuz Beyazı', hex: '#EEEAE0', rib: '#E4DFD3' },
-    { name: 'Zeytin Karası', hex: '#1D1D1F', rib: '#151517' },
-    { name: 'Çeşme Kumu', hex: '#D8CAB2', rib: '#CDBEA4' },
-    { name: 'Kordon Taşı', hex: '#A8A8A3', rib: '#9C9C97' },
-    { name: 'Zeytin Yaprağı', hex: '#97A285', rib: '#8B9679' },
+    { name: 'Kırık Beyaz', hex: '#EEEAE0', rib: '#E4DFD3' },
+    { name: 'Kömür', hex: '#1D1D1F', rib: '#151517' },
+    { name: 'Kum', hex: '#D8CAB2', rib: '#CDBEA4' },
+    { name: 'Gri Melanj', hex: '#A8A8A3', rib: '#9C9C97' },
+    { name: 'Adaçayı', hex: '#97A285', rib: '#8B9679' },
     { name: 'Kiremit', hex: '#AE644A', rib: '#A25A41' },
-    { name: 'Kahve Telvesi', hex: '#4A3328', rib: '#402B21' },
-    { name: 'Körfez Gecesi', hex: '#1F2B45', rib: '#18233A' },
-    { name: 'Ilıca', hex: '#8BCFC2', rib: '#7EC4B6' },
+    { name: 'Kahve', hex: '#4A3328', rib: '#402B21' },
+    { name: 'Gece Mavisi', hex: '#1F2B45', rib: '#18233A' },
+    { name: 'Su Yeşili', hex: '#8BCFC2', rib: '#7EC4B6' },
     { name: 'Çini Mavisi', hex: '#22509E', rib: '#1C4689' }
   ];
 
