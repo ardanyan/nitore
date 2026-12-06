@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr" data-type="product" data-radius="sharp" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ödeme (demo) | NITORE</title>
+<meta name="description" content="NITORE ödeme sayfasının demosu. Sipariş alınmaz.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ödeme (demo) | NITORE">
+<meta property="og:description" content="NITORE ödeme sayfasının demosu. Sipariş alınmaz.">
+<meta property="og:image" content="https://ardanyan.github.io/nitore/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/nitore-n.png" type="image/png">
+<meta name="theme-color" content="#eeeae0">
+<link rel="canonical" href="https://ardanyan.github.io/nitore/odeme.html">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/shop/magaza.css?v=15">
+
+</head>
+<body>
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">İçeriğe geç</a>
+    <a class="nav__logo" href="index.html"><img src="assets/nitore-wordmark.png" alt="NITORE"></a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <div class="nav__item"><a class="nav__link" href="tisortler.html">Tişörtler</a></div>
+      <div class="nav__item"><a class="nav__link" href="secki.html">Seçki</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#kumas">Kumaş</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#kaliplar">Kalıplar</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" href="favoriler.html">Favoriler<span class="adet" data-adet="favori"></span></a>
+      <a class="nav__link nav__sepet" href="sepet.html">Sepet<span class="adet" data-adet="sepet"></span></a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<main id="top" class="magaza">
+<div class="wrap">
+  <div class="baslik"><h1>Ödeme</h1><p>Bu sayfa bir demo. Satış başlamadı; yazdıklarınız kaydedilmez ve hiçbir yere gönderilmez.</p></div>
+  <div class="iki">
+    <form class="odeme-form" data-odeme-form novalidate>
+      <h2>Teslimat bilgileri</h2>
+      <div class="odeme-iki"><div class="field tam"><label for="ad">Ad soyad</label><input id="ad" name="ad" type="text" autocomplete="name" required aria-describedby="ad-h"><p class="field__error" id="ad-h" hidden>Adınızı ve soyadınızı yazın.</p></div><div class="field tam"><label for="eposta">E-posta</label><input id="eposta" name="eposta" type="email" autocomplete="email" required aria-describedby="eposta-h"><p class="field__error" id="eposta-h" hidden>İçinde @ olan bir e-posta adresi yazın.</p></div><div class="field tam"><label for="adres">Adres</label><input id="adres" name="adres" type="text" autocomplete="street-address" required aria-describedby="adres-h"><p class="field__error" id="adres-h" hidden>Mahalle, sokak ve kapı numarasını yazın.</p></div><div class="field "><label for="ilce">İlçe</label><input id="ilce" name="ilce" type="text" autocomplete="address-level2" required aria-describedby="ilce-h"><p class="field__error" id="ilce-h" hidden>İlçenizi yazın.</p></div><div class="field "><label for="il">İl</label><input id="il" name="il" type="text" autocomplete="address-level1" required aria-describedby="il-h"><p class="field__error" id="il-h" hidden>İlinizi yazın.</p></div></div>
+      <h2>Ödeme yöntemi</h2><p>Kart bilgisi bu demoda istenmiyor.</p>
+      <button class="btn btn--primary" type="submit">Demo siparişi dene</button>
+      <p class="durum" role="status" data-durum></p>
+    </form>
+    <aside class="ozet" aria-labelledby="ozet-h"><h2 id="ozet-h">Sepetiniz</h2><div data-ozet></div><a class="link" href="sepet.html">Sepeti düzenle</a></aside>
+  </div></div>
+</main>
+<footer class="footer alt"><div class="wrap"><div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4"><img class="alt-logo" src="assets/nitore-wordmark.png" alt="NITORE" loading="lazy"><p class="footer__lede">Unisex pamuklu tişörtler. Yaz 2027.</p></div>
+        <div class="span-3 footer__col"><h3>Mağaza</h3><ul><li><a href="tisortler.html">Tüm tişörtler</a></li><li><a href="secki.html">Tasarımlı seçki</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Bilgi</h3><ul><li><a href="index.html#kumas">Kumaş</a></li><li><a href="index.html#kaliplar">Kalıplar</a></li></ul></div>
+      </div>
+      <div class="footer__legal"><span>&copy; 2026 NITORE. Renkler ekranda yaklaşık görünür.</span>
+        <a class="credits" href="fotograflar.html">Fotoğraflar: Wikimedia Commons</a></div>
+    </div></div></footer>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/shop/magaza.js?v=15"></script>
+</body>
+</html>
