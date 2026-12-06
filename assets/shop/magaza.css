@@ -160,4 +160,4 @@
 @media (min-width: 1024px) { .hero--photo > .hero__bg { top: var(--nav); height: calc(100% - var(--nav)); } }
 @media (min-width: 1024px) { .footer__legal > .credits { flex: 0 1 auto; width: auto; } }
 @media (max-width: 1023px) { .wrap > .grid.fill.vitrin { flex: 1 0 auto; min-height: auto; } }
-@media (max-width: 1023px) { .nav.is-open .nav__actions .nav.is-open .nav__actions .nav__link::before, .nav.is-open .nav__actions .nav__link::after { content: none !important; } }
+@media (max-width: 1023px) { .nav.is-open .nav__actions .nav__link[aria-current="page"]::after { display: none; } }
