@@ -3,7 +3,7 @@
 import { writeFileSync } from 'node:fs';
 import { URUNLER, RENKLER, KALIPLAR, BEDENLER, bul, sayfa, fiyatYaz, tisort } from '../assets/shop/urunler.js';
 
-const V = '16';
+const V = '17';
 const YAYIN = 'https://ardanyan.github.io/nitore/';
 const ok = '<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg>';
 const kalp = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 15 12 20 12 20Z"/></svg>';
