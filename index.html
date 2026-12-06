@@ -4,80 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NITORE · Yaz 2027</title>
-<meta name="description" content="NITORE: İzmir'den yeni bir tişört markası. Ege'den on renk, altı hikâye. Yaz 2027.">
+<meta name="description" content="NITORE: yeni bir tişört markası. On renk, altı hikâye. Yaz 2027.">
 <meta property="og:title" content="NITORE · Yaz 2027">
-<meta property="og:description" content="Ege'den on renk, altı hikâye. 200 g/m² pamuk tişört.">
+<meta property="og:description" content="On renk, altı hikâye. 200 g/m² pamuk tişört.">
 <meta property="og:image" content="assets/nitore-logo.png">
-<meta name="theme-color" content="#F1F0EC">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" href="assets/nitore-n.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="site-head">
-  <a class="brand" href="#top" aria-label="NITORE ana sayfa"><i class="brand-n" aria-hidden="true"></i><span>NITORE</span></a>
-  <nav class="nav" aria-label="Bölümler">
-    <a href="#renkler">Renkler</a>
-    <a href="#gramaj">Kumaş</a>
-    <a href="#secki">Seçki</a>
-    <a href="#kalip">Kalıp</a>
-    <a href="#yakinda">Yakında</a>
-  </nav>
+<header class="head">
+  <div class="wrap">
+    <nav aria-label="Bölümler">
+      <a href="#basic">Basic</a>
+      <a href="#secki">Seçki</a>
+      <a href="#kumas">Kumaş</a>
+    </nav>
+    <a class="logo" href="#top" aria-label="NITORE ana sayfa"></a>
+    <a class="soon-pill" href="#yakinda">Yaz 2027</a>
+  </div>
 </header>
 
 <main id="top">
 
-<section class="hero" aria-label="Giriş">
-  <div class="hero-sun" aria-hidden="true"></div>
-  <div class="eyebrow">İlkbahar / Yaz 2027 · İzmir</div>
-  <h1 class="mega">NITORE</h1>
-  <div class="hero-row">
-    <p class="big">Sade bir tişört.<br>Ege'den on renk, altı hikâye.</p>
-    <p>İzmir'den doğan yeni bir giyim markası. İlk adım, yaz için tasarlanmış unisex tişörtler.</p>
-    <a class="scroll-hint" href="#renkler">Renkleri gez <i aria-hidden="true"></i></a>
-  </div>
-</section>
-
-<section id="renkler" class="hscroll" aria-label="Ege'den on renk">
-  <div class="hs-sticky">
-    <div class="hs-track" id="track"></div>
-    <div class="hs-dots" id="dots" aria-hidden="true"></div>
-  </div>
-</section>
-
-<section id="gramaj" class="weight" aria-label="Kumaş ağırlığı">
-  <div class="gsm rv" aria-live="polite"><span id="gsmNum">200</span><small>g/m²</small></div>
-  <div class="rv">
-    <div class="eyebrow" style="color:#A9A397">Kumaş</div>
-    <h2 id="gsmTitle">Dolgun, ama yazlık.</h2>
-    <p id="gsmText">İlk koleksiyonun standardı: %100 pamuk, 200 g/m². Ne ince ne ağır; üzerinde duruşu olan ama Ege sıcağında nefes alan bir tişört.</p>
-    <div class="pills" role="group" aria-label="Gramaj seç">
-      <button type="button" data-gsm="190" aria-pressed="false">190</button>
-      <button type="button" data-gsm="200" aria-pressed="true">200</button>
-      <button type="button" data-gsm="210" aria-pressed="false">210</button>
+<section class="hero wrap" aria-label="Giriş">
+  <div class="hero-card">
+    <p class="word" aria-label="NITORE" id="word"></p>
+    <div class="hero-grid">
+      <h1>Sade bir tişört.<br>Senin rengin.</h1>
+      <p class="tagline">Rengini seç.<br>Kalıbını bul.<br>Yazı kendi ritminde yaşa.<small>NITORE Basic · NITORE Seçki</small></p>
     </div>
-    <div class="fabric" id="fabric" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   </div>
+  <nav class="tabs" aria-label="Koleksiyon">
+    <a href="#basic">Basic Tişört</a>
+    <a href="#secki">Tasarım Seçkisi</a>
+    <a href="#kumas">Kumaş &amp; Kalıp</a>
+    <a href="#yakinda">Yakında</a>
+  </nav>
 </section>
 
-<section id="secki" class="secki" aria-label="Tasarım seçkisi">
-  <div class="sec-head rv">
-    <div>
-      <div class="eyebrow">Tasarım seçkisi</div>
-      <h2>Altı hikâye,<br><em>altı tişört.</em></h2>
-    </div>
-    <p>Her çizim tek bir tişört rengi için düşünüldü: baskı ile zemin birlikte. Bunlar ilk konseptler; son hâlleri koleksiyonla birlikte gelecek.</p>
-  </div>
+<section id="basic" class="lineup wrap" aria-label="NITORE Basic Tişört">
+  <h2>NITORE Basic Tişört</h2>
+  <p class="desc">%100 pamuk, 200 g/m². On renk, tek ve sade bir duruş.</p>
+  <div class="row" id="basicRow"></div>
+</section>
 
-  <div class="cards">
-
-    <article class="card rv">
-      <span class="chip">Konsept</span>
-      <figure>
-        <svg viewBox="0 0 400 440" role="img" aria-label="Tuz Beyazı tişört, göğüste zeytin dalı çizimi">
+<section id="secki" class="lineup wrap" aria-label="NITORE Tasarım Seçkisi">
+  <h2>NITORE Seçki</h2>
+  <p class="desc">Her çizim tek bir tişört rengi için. İlk konseptler; son hâlleri koleksiyonla gelecek.</p>
+  <div class="row">
+      <a class="prod" href="#yakinda" aria-label="Zeytin Dalı — yakında">
+        <figure><svg viewBox="0 0 400 440" role="img" aria-label="Tuz Beyazı tişört, göğüste zeytin dalı çizimi">
           <path d="M140 30 C160 52 240 52 260 30 L330 52 C350 60 362 72 370 90 L398 168 L338 190 L320 150 L322 420 C260 428 140 428 78 420 L80 150 L62 190 L2 168 L30 90 C38 72 50 60 70 52 Z" fill="#EEEAE0"/>
           <path d="M8 158 L64 179 M392 158 L336 179" stroke="#000" stroke-opacity="0.12" stroke-width="2"/>
           <path d="M150 28 C168 58 232 58 250 28 C230 38 170 38 150 28 Z" fill="#000" opacity="0.25"/>
@@ -94,18 +75,13 @@
             <ellipse cx="11" cy="0" rx="11" ry="3.8" transform="translate(247 101) rotate(8)"/>
           </g>
           <g fill="#1D1D1F"><circle cx="188" cy="152" r="4.6"/><circle cx="211" cy="139" r="4.6"/><circle cx="233" cy="123" r="4.2"/></g>
-          <text x="205" y="188" text-anchor="middle" font-family="Inter, sans-serif" font-size="6.5" letter-spacing="3" fill="#3E4A33">ZEYTİN · EGE</text>
-        </svg>
-      </figure>
-      <h3>Zeytin Dalı</h3>
-      <p>Ege'nin en eski ağacından tek bir dal. Sessiz, zarif; her yaşa giyilir.</p>
-      <div class="meta">Tuz Beyazı · göğüs · 2 renk baskı</div>
-    </article>
-
-    <article class="card rv">
-      <span class="chip">Konsept</span>
-      <figure>
-        <svg viewBox="0 0 400 440" role="img" aria-label="Körfez Gecesi tişört, sol göğüste küçük gün batımı ve dalgalar">
+          <text x="206.5" y="188" text-anchor="middle" font-family="Inter, sans-serif" font-size="6.5" letter-spacing="3" fill="#3E4A33">ZEYTİN · EGE</text>
+        </svg></figure>
+        <h3>Zeytin Dalı</h3>
+        <p>Tuz Beyazı · göğüs · 2 renk baskı</p>
+      </a>
+      <a class="prod" href="#yakinda" aria-label="Kordon Ufku — yakında">
+        <figure><svg viewBox="0 0 400 440" role="img" aria-label="Körfez Gecesi tişört, sol göğüste küçük gün batımı ve dalgalar">
           <path d="M140 30 C160 52 240 52 260 30 L330 52 C350 60 362 72 370 90 L398 168 L338 190 L320 150 L322 420 C260 428 140 428 78 420 L80 150 L62 190 L2 168 L30 90 C38 72 50 60 70 52 Z" fill="#1F2B45"/>
           <path d="M8 158 L64 179 M392 158 L336 179" stroke="#000" stroke-opacity="0.25" stroke-width="2"/>
           <path d="M150 28 C168 58 232 58 250 28 C230 38 170 38 150 28 Z" fill="#000" opacity="0.35"/>
@@ -114,18 +90,13 @@
           <path d="M228 130 Q236 126 244 130 T260 130 T276 130 T282 130" fill="none" stroke="#EEEAE0" stroke-width="1.6" stroke-linecap="round"/>
           <path d="M234 137 Q242 133 250 137 T266 137 T276 137" fill="none" stroke="#EEEAE0" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
           <path d="M242 144 Q248 141 254 144 T268 144" fill="none" stroke="#EEEAE0" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
-          <text x="254" y="158" text-anchor="middle" font-family="Inter, sans-serif" font-size="5.5" letter-spacing="2.4" fill="#EEEAE0">KORDON</text>
-        </svg>
-      </figure>
-      <h3>Kordon Ufku</h3>
-      <p>Kordon'da akşamüstü: güneş körfeze iner, üç dalga kalır. Küçük, kalbin üstünde.</p>
-      <div class="meta">Körfez Gecesi · sol göğüs · nakış</div>
-    </article>
-
-    <article class="card rv">
-      <span class="chip">Konsept</span>
-      <figure>
-        <svg viewBox="0 0 400 440" role="img" aria-label="Tuz Beyazı tişört sırtı, büyük kobalt sekiz köşeli yıldız">
+          <text x="255.2" y="158" text-anchor="middle" font-family="Inter, sans-serif" font-size="5.5" letter-spacing="2.4" fill="#EEEAE0">KORDON</text>
+        </svg></figure>
+        <h3>Kordon Ufku</h3>
+        <p>Körfez Gecesi · sol göğüs · nakış</p>
+      </a>
+      <a class="prod" href="#yakinda" aria-label="Çini Yıldızı — yakında">
+        <figure><svg viewBox="0 0 400 440" role="img" aria-label="Tuz Beyazı tişört sırtı, büyük kobalt sekiz köşeli yıldız">
           <path d="M140 30 C160 44 240 44 260 30 L330 52 C350 60 362 72 370 90 L398 168 L338 190 L320 150 L322 420 C260 428 140 428 78 420 L80 150 L62 190 L2 168 L30 90 C38 72 50 60 70 52 Z" fill="#EEEAE0"/>
           <path d="M8 158 L64 179 M392 158 L336 179" stroke="#000" stroke-opacity="0.12" stroke-width="2"/>
           <path d="M138 28 C158 48 242 48 262 28 L252 27 C234 40 166 40 148 27 Z" fill="#E4DFD3"/>
@@ -142,18 +113,13 @@
             <circle cx="200" cy="122" r="4"/><circle cx="200" cy="258" r="4"/><circle cx="132" cy="190" r="4"/><circle cx="268" cy="190" r="4"/>
             <circle cx="152" cy="142" r="3"/><circle cx="248" cy="142" r="3"/><circle cx="152" cy="238" r="3"/><circle cx="248" cy="238" r="3"/>
           </g>
-          <text x="200" y="306" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="15" font-weight="600" letter-spacing="7" fill="#22509E">NITORE</text>
-        </svg>
-      </figure>
-      <h3>Çini Yıldızı</h3>
-      <p>Anadolu çinisinin geometrisinden özgün bir yıldız. Önü sade, sırtı konuşur.</p>
-      <div class="meta">Tuz Beyazı · sırt · 1 renk baskı</div>
-    </article>
-
-    <article class="card rv">
-      <span class="chip">Konsept</span>
-      <figure>
-        <svg viewBox="0 0 400 440" role="img" aria-label="Zeytin Karası tişört, göğüste çizgili gün batımı ve 19.40 yazısı">
+          <text x="203.5" y="306" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="15" font-weight="600" letter-spacing="7" fill="#22509E">NITORE</text>
+        </svg></figure>
+        <h3>Çini Yıldızı</h3>
+        <p>Tuz Beyazı · sırt · 1 renk baskı</p>
+      </a>
+      <a class="prod" href="#yakinda" aria-label="Gün Batımı 19.40 — yakında">
+        <figure><svg viewBox="0 0 400 440" role="img" aria-label="Zeytin Karası tişört, göğüste çizgili gün batımı ve 19.40 yazısı">
           <defs><linearGradient id="sun4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9C9A0"/><stop offset="1" stop-color="#AE644A"/></linearGradient></defs>
           <path d="M140 30 C160 52 240 52 260 30 L330 52 C350 60 362 72 370 90 L398 168 L338 190 L320 150 L322 420 C260 428 140 428 78 420 L80 150 L62 190 L2 168 L30 90 C38 72 50 60 70 52 Z" fill="#1D1D1F"/>
           <path d="M8 158 L64 179 M392 158 L336 179" stroke="#fff" stroke-opacity="0.08" stroke-width="2"/>
@@ -165,18 +131,13 @@
           <rect x="150" y="181" width="100" height="30" fill="#1D1D1F"/>
           <path d="M140 182 L260 182" stroke="#D8CAB2" stroke-width="1.4"/>
           <text x="200" y="212" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="20" font-weight="600" fill="#D8CAB2">19.40</text>
-          <text x="200" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" letter-spacing="3" fill="#D8CAB2">İZMİR KÖRFEZİ</text>
-        </svg>
-      </figure>
-      <h3>Gün Batımı 19.40</h3>
-      <p>Haziranda güneşin körfeze indiği saat. Kiremitten kuma, siyahın üstünde sıcak bir iz.</p>
-      <div class="meta">Zeytin Karası · ön · 3 renk baskı</div>
-    </article>
-
-    <article class="card rv">
-      <span class="chip">Konsept</span>
-      <figure>
-        <svg viewBox="0 0 400 440" role="img" aria-label="Tuz Beyazı zemin, Ilıca rengi çizgili, lacivert yakalı ringer tişört">
+          <text x="201.5" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" letter-spacing="3" fill="#D8CAB2">KÖRFEZ · HAZİRAN</text>
+        </svg></figure>
+        <h3>Gün Batımı 19.40</h3>
+        <p>Zeytin Karası · ön · 3 renk baskı</p>
+      </a>
+      <a class="prod" href="#yakinda" aria-label="Ege Çizgisi — yakında">
+        <figure><svg viewBox="0 0 400 440" role="img" aria-label="Tuz Beyazı zemin, Ilıca rengi çizgili, lacivert yakalı ringer tişört">
           <defs><clipPath id="cp5"><path d="M140 30 C160 52 240 52 260 30 L330 52 C350 60 362 72 370 90 L398 168 L338 190 L320 150 L322 420 C260 428 140 428 78 420 L80 150 L62 190 L2 168 L30 90 C38 72 50 60 70 52 Z"/></clipPath></defs>
           <path d="M140 30 C160 52 240 52 260 30 L330 52 C350 60 362 72 370 90 L398 168 L338 190 L320 150 L322 420 C260 428 140 428 78 420 L80 150 L62 190 L2 168 L30 90 C38 72 50 60 70 52 Z" fill="#EEEAE0"/>
           <g clip-path="url(#cp5)" stroke="#8BCFC2" stroke-width="7"><path d="M0 84 H400 M0 112 H400 M0 140 H400 M0 168 H400 M0 196 H400 M0 224 H400 M0 252 H400 M0 280 H400 M0 308 H400 M0 336 H400 M0 364 H400 M0 392 H400"/></g>
@@ -184,17 +145,12 @@
           <path d="M150 28 C168 58 232 58 250 28 C230 38 170 38 150 28 Z" fill="#000" opacity="0.25"/>
           <path d="M136 28 C156 76 244 76 264 28 L250 27 C234 58 166 58 150 27 Z" fill="#1F2B45"/>
           <text x="257" y="128" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="24" font-weight="600" fill="#1F2B45">N</text>
-        </svg>
-      </figure>
-      <h3>Ege Çizgisi</h3>
-      <p>Retro çizgi ve kontrast yaka: tasarımlı ama sade. Çizgili tişörtün NITORE hâli.</p>
-      <div class="meta">Tuz Beyazı + Ilıca · ringer yaka · N nakış</div>
-    </article>
-
-    <article class="card rv">
-      <span class="chip">Konsept</span>
-      <figure>
-        <svg viewBox="0 0 400 440" role="img" aria-label="Kahve Telvesi tişört sırtı, kademeli tonlarda tekrar eden NITORE yazısı">
+        </svg></figure>
+        <h3>Ege Çizgisi</h3>
+        <p>Tuz Beyazı + Ilıca · ringer yaka · N nakış</p>
+      </a>
+      <a class="prod" href="#yakinda" aria-label="N Ritim — yakında">
+        <figure><svg viewBox="0 0 400 440" role="img" aria-label="Kahve Telvesi tişört sırtı, kademeli tonlarda tekrar eden NITORE yazısı">
           <path d="M140 30 C160 44 240 44 260 30 L330 52 C350 60 362 72 370 90 L398 168 L338 190 L320 150 L322 420 C260 428 140 428 78 420 L80 150 L62 190 L2 168 L30 90 C38 72 50 60 70 52 Z" fill="#4A3328"/>
           <path d="M8 158 L64 179 M392 158 L336 179" stroke="#000" stroke-opacity="0.25" stroke-width="2"/>
           <path d="M138 28 C158 48 242 48 262 28 L252 27 C234 40 166 40 148 27 Z" fill="#402B21"/>
@@ -206,55 +162,33 @@
             <text x="204" y="282" fill="#E9DCC9">NITORE</text>
           </g>
           <text x="200" y="302" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" letter-spacing="3" fill="#B49A85">YAZ · 2027</text>
-        </svg>
-      </figure>
-      <h3>N Ritim</h3>
-      <p>Markanın adı, beş kez ve her seferinde biraz daha açık: tonal, sessiz, uzaktan okunur.</p>
-      <div class="meta">Kahve Telvesi · sırt · tonal baskı</div>
-    </article>
-
+        </svg></figure>
+        <h3>N Ritim</h3>
+        <p>Kahve Telvesi · sırt · tonal baskı</p>
+      </a>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-in">
-    <span>Ege'den on renk <b>·</b> 200 g/m² <b>·</b> Yaz 2027 <b>·</b> İzmir <b>·</b> Altı hikâye <b>·</b></span>
-    <span>Ege'den on renk <b>·</b> 200 g/m² <b>·</b> Yaz 2027 <b>·</b> İzmir <b>·</b> Altı hikâye <b>·</b></span>
-  </div>
-</div>
-
-<section id="kalip" class="fits" aria-label="Kalıplar">
-  <div class="rv">
-    <div class="eyebrow">Kalıp</div>
-    <h2>Üç duruş.</h2>
-    <p style="margin:0;font-size:17px;line-height:1.6;color:var(--muted);max-width:40ch">Aynı kumaş, üç farklı siluet. Üzerine geçirip karşılaştırın.</p>
-    <ul class="fit-list" role="group" aria-label="Kalıp seç">
-      <li><button type="button" data-fit="regular" aria-pressed="true"><b>01</b><span><b>Regular</b></span><em>Ne dar ne bol. Omuza oturan, zamansız klasik.</em></button></li>
-      <li><button type="button" data-fit="relax" aria-pressed="false"><b>02</b><span><b>Relax</b></span><em>Omuzdan dökülen, bir beden ferah duruş.</em></button></li>
-      <li><button type="button" data-fit="over" aria-pressed="false"><b>03</b><span><b>Oversize</b></span><em>Geniş gövde, düşük omuz, kısa ve düz etek.</em></button></li>
-    </ul>
-  </div>
-  <div class="fit-art rv">
-    <svg viewBox="-10 0 420 450" role="img" aria-label="Regular, Relax ve Oversize kalıplarının üst üste çizimi">
-      <path data-fit="over" d="M138 28 C158 50 242 50 262 28 L352 44 C370 52 380 70 386 96 L400 214 L334 226 L334 170 L338 410 C268 418 132 418 62 410 L66 170 L66 226 L0 214 L14 96 C20 70 30 52 48 44 Z"/>
-      <path data-fit="relax" d="M140 30 C160 52 240 52 260 30 L338 50 C356 58 366 74 372 96 L398 192 L334 210 L326 160 L330 426 C262 434 138 434 70 426 L74 160 L66 210 L2 192 L28 96 C34 74 44 58 62 50 Z"/>
-      <path data-fit="regular" class="on" d="M140 30 C160 52 240 52 260 30 L330 52 C350 60 362 72 370 90 L398 168 L338 190 L320 150 L322 420 C260 428 140 428 78 420 L80 150 L62 190 L2 168 L30 90 C38 72 50 60 70 52 Z"/>
-    </svg>
-  </div>
+<section id="kumas" class="info wrap" aria-label="Kumaş ve kalıp">
+  <div><b>200 g/m²</b><span>%100 pamuk. Dolgun ama yazlık; ilerleyen sezonlarda 190 ve 210 g/m² seçenekleri de gelecek.</span></div>
+  <div><b>3 kalıp</b><span>Regular: ne dar ne bol. Relax: omuzdan dökümlü. Oversize: geniş gövde, düşük omuz.</span></div>
+  <div><b>Unisex</b><span>Herkes için tek bir dil: sade kesim, temiz yaka, iddiasız ama özenli.</span></div>
 </section>
 
-<section id="yakinda" class="soon" aria-label="Yakında">
-  <div class="soon-logo" aria-hidden="true"></div>
-  <div class="eyebrow" style="color:#1F3D39">İlk koleksiyon</div>
-  <h2 class="rv">Yakında.</h2>
-  <p class="rv">NITORE'nin ilk tişörtleri 2027 yazında geliyor. Satış kanalları ve sipariş çok yakında bu sayfada.</p>
+<section id="yakinda" class="wrap" aria-label="Yakında">
+  <div class="closing">
+    <div>
+      <h2>Yakında.</h2>
+      <p>NITORE'nin ilk tişörtleri 2027 yazında geliyor. Satış kanalları çok yakında bu sayfada.</p>
+    </div>
+    <i class="n" aria-hidden="true"></i>
+  </div>
 </section>
 
 </main>
 
 <footer>
-  <span>© 2026 NITORE · İzmir</span>
-  <span>Renkler ekranda yaklaşık görünür.</span>
+  <div class="wrap"><span>© 2026 NITORE</span><span>Renkler ekranda yaklaşık görünür.</span></div>
 </footer>
 
 <script src="main.js"></script>
