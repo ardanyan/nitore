@@ -6,7 +6,7 @@
   --p-inv-accent: #eeeae0; --p-inv-accent-ink: #1d1d1f; --p-inv-action: #eeeae0; --p-inv-action-ink: #1d1d1f;
   --font-display: "Fraunces", Georgia, serif; --font-text: "Figtree", system-ui, sans-serif;
   --display-weight: 400; --display-tracking: -0.02em; --display-tracking-xl: -0.028em; --display-axes: 'SOFT' 30, 'WONK' 0;
-  --resim: #dad3c3; --r-lg: 0px; --r-md: 0px; --r-sm: 0px; --r-btn: 0px;
+  --resim: #dad3c3; --r-lg: 14px; --r-md: 10px; --r-sm: 8px; --r-btn: 8px;
 }
 [hidden] { display: none !important; }
 .gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
@@ -164,3 +164,7 @@
 /* ana düğme üzerine gelince koyulaşır: yazı kontrastı düşmez */
 @media (hover: hover) { :root .btn.btn--primary:hover { background: #743b27; } }
 :root .btn.btn--primary:active { background: #673422; }
+/* yumuşak köşeler: büyük yüzeyler 14, küçük görseller 8 */
+.kart__resim, .urun__resim, .ozet, .develop, .develop img { border-radius: var(--r-lg); }
+.satir__resim { border-radius: var(--r-sm); }
+@media (max-width: 639px) { .kart__resim { border-radius: var(--r-md); } }
